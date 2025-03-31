@@ -67,3 +67,12 @@ OAuth2 delega la autorización a un **servidor de autorización** que otorga un 
 ![OAuth2, OpenID Connect y TLS](https://github.com/user-attachments/assets/b8ee3fd8-f2bf-4507-87e5-d3a3b506c70a)
 
 ---
+
+## Instrucciones de Instalación
+Clonar el repositorio:
+
+git clone https://github.com/AndreSosa21/Fluxbank
+
+O copiar el siguiente despliegue en Postman:
+
+[https://state-pattern-andresosa21-andresosa21s-projects.vercel.app/](https://fluxbank-delta.vercel.app)
